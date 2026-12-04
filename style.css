@@ -1,0 +1,350 @@
+/* Downloaded Font */
+
+@font-face {
+    font-family: 'Cinzel';
+    src: url('../fonts/CinzelDecorative-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090909;
+    color: #eeeeee;
+    font-family: 'Cinzel', Georgia, serif;
+    text-align: center;
+    line-height: 1.7;
+}
+
+h1, h2, h3, p, button {
+    font-family: 'Cinzel', Georgia, serif;
+}
+
+
+/* Hero Section */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background:
+        radial-gradient(circle at center, #292929 0%, #090909 70%);
+}
+
+.small-heading {
+    color: #bcbcbc;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 7vw, 65px);
+    color: #ffffff;
+    letter-spacing: 2px;
+}
+
+.line {
+    width: 100px;
+    height: 2px;
+    background: silver;
+    margin: 25px auto;
+}
+
+.hero h2 {
+    font-size: clamp(23px, 5vw, 38px);
+    color: #d3d3d3;
+}
+
+.hero-text {
+    color: #aaaaaa;
+    margin-top: 12px;
+}
+
+
+/* Music Button */
+
+.music-btn {
+    margin-top: 30px;
+    padding: 12px 25px;
+    border: 1px solid silver;
+    background: transparent;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.music-btn:hover {
+    background: silver;
+    color: black;
+}
+
+
+/* Message Section */
+
+.message-section,
+.gallery-section,
+.quiz-section {
+    padding: 70px 20px;
+}
+
+section h2 {
+    font-size: clamp(25px, 5vw, 38px);
+    margin-bottom: 15px;
+    color: #e1e1e1;
+}
+
+.message-box {
+    max-width: 750px;
+    margin: 30px auto 0;
+    padding: 35px 25px;
+    background: #eeeeee;
+    color: #161616;
+    border-radius: 8px;
+    box-shadow: 0 5px 25px rgba(255,255,255,0.08);
+}
+
+.message-box p {
+    margin-bottom: 18px;
+}
+
+.message-box .birthday-wish {
+    font-weight: bold;
+    margin-bottom: 0;
+    font-size: 18px;
+}
+
+
+/* Gallery Section */
+
+.gallery-section {
+    background: #111111;
+}
+
+.section-subtitle {
+    color: #a9a9a9;
+    margin-bottom: 35px;
+}
+
+.gallery-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.gallery {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    width: 85%;
+    padding: 15px 5px;
+}
+
+.gallery::-webkit-scrollbar {
+    display: none;
+}
+
+.photo-card {
+    flex: 0 0 260px;
+    height: 320px;
+    overflow: hidden;
+    border: 1px solid #555555;
+    border-radius: 10px;
+    background: #222222;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.photo-card img:hover {
+    transform: scale(1.06);
+}
+
+.slide-btn {
+    background: transparent;
+    color: silver;
+    border: 1px solid silver;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: 0.3s;
+}
+
+.slide-btn:hover {
+    background: silver;
+    color: black;
+}
+
+
+/* Quiz Section */
+
+.quiz-card {
+    max-width: 650px;
+    margin: 30px auto 0;
+    padding: 35px 25px;
+    background: #191919;
+    border: 1px solid #555555;
+    border-radius: 12px;
+}
+
+.question-count {
+    color: silver;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.quiz-card h3 {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+#options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.option-btn {
+    width: 100%;
+    padding: 13px;
+    background: #292929;
+    color: white;
+    border: 1px solid #666666;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.option-btn:hover:not(:disabled) {
+    background: #444444;
+}
+
+.option-btn:disabled {
+    cursor: default;
+}
+
+.option-btn.correct {
+    background: #245c37;
+    border-color: #4caf50;
+}
+
+.option-btn.wrong {
+    background: #702f2f;
+    border-color: #e05252;
+}
+
+#feedback {
+    min-height: 30px;
+    margin: 18px 0;
+    color: #cccccc;
+}
+
+.quiz-btn {
+    padding: 12px 25px;
+    background: silver;
+    color: black;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.quiz-btn:hover {
+    background: white;
+}
+
+#result-box h3 {
+    color: silver;
+    margin-bottom: 15px;
+}
+
+
+/* Footer */
+
+footer {
+    padding: 35px 15px;
+    background: #050505;
+    color: #aaaaaa;
+}
+
+footer h3 {
+    color: white;
+    margin-top: 12px;
+}
+
+.footer-small {
+    font-size: 12px;
+    margin-top: 10px;
+    color: #777777;
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .message-section,
+    .gallery-section,
+    .quiz-section {
+        padding: 50px 15px;
+    }
+
+    .message-box {
+        padding: 25px 18px;
+    }
+
+    .gallery-wrapper {
+        gap: 5px;
+    }
+
+    .gallery {
+        width: 78%;
+        gap: 12px;
+    }
+
+    .photo-card {
+        flex-basis: 230px;
+        height: 280px;
+    }
+
+    .slide-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+    .quiz-card {
+        padding: 25px 15px;
+    }
+
+}

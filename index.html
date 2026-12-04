@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Binay Sir's Legacy</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Background Music -->
+    <audio id="birthdayMusic" src="audio/m8-outro.mp3" loop></audio>
+
+    <!-- Header -->
+    <header class="hero">
+        <p class="small-heading">A DAY TO CELEBRATE</p>
+
+        <h1>Binay Sir's Legacy</h1>
+
+        <div class="line"></div>
+
+        <h2>Happy Birthday, Sir!</h2>
+
+        <p class="hero-text">
+            Celebrating a teacher who makes a difference.
+        </p>
+
+        <button id="musicToggle" class="music-btn">
+            ▶ Play Music
+        </button>
+    </header>
+
+
+    <!-- Birthday Message -->
+    <section class="message-section">
+
+        <h2>A Message for You</h2>
+
+        <div class="message-box">
+
+            <p>
+                Some people teach lessons, while some leave a lasting
+                impression on the people they meet.
+            </p>
+
+            <p>
+                A good teacher does more than explain books.
+                They inspire us to think, encourage us to grow,
+                and remind us that we are capable of more than we imagine.
+            </p>
+
+            <p>
+                Thank you for your guidance, patience, and everything
+                you have taught us.
+            </p>
+
+            <p class="birthday-wish">
+                Wishing you a very Happy Birthday, Binay Sir!
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Photo Gallery -->
+    <section class="gallery-section">
+
+        <h2>Memories</h2>
+
+        <p class="section-subtitle">
+            A collection of special moments.
+        </p>
+
+        <div class="gallery-wrapper">
+
+            <button class="slide-btn" id="prevSlide">
+                &#10094;
+            </button>
+
+            <div class="gallery" id="gallery">
+
+                <div class="photo-card">
+                    <img src="images/sir1.jpg" alt="Binay Sir - Photo 1">
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/sir2.jpg" alt="Binay Sir - Photo 2">
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/sir3.jpg" alt="Binay Sir - Photo 3">
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/sir4.jpg" alt="Binay Sir - Photo 4">
+                </div>
+
+            </div>
+
+            <button class="slide-btn" id="nextSlide">
+                &#10095;
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Quiz -->
+    <section class="quiz-section">
+
+        <h2>Can You Guess?</h2>
+
+        <p class="section-subtitle">
+            A little quiz to make the celebration more fun.
+        </p>
+
+        <div class="quiz-card">
+
+            <p id="question-count" class="question-count">
+                Question 1 of 6
+            </p>
+
+            <h3 id="question">
+                Loading question...
+            </h3>
+
+            <div id="options-container"></div>
+
+            <p id="feedback" aria-live="polite"></p>
+
+            <button id="next-btn" class="quiz-btn" hidden>
+                Next Question →
+            </button>
+
+            <div id="result-box" hidden>
+
+                <h3>Quiz Completed!</h3>
+
+                <p id="result-text"></p>
+
+                <button id="restart-btn" class="quiz-btn">
+                    Play Again
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="line"></div>
+
+        <p>Made with respect and gratitude.</p>
+
+        <h3>Happy Birthday, Binay Sir!</h3>
+
+        <p class="footer-small">A small tribute to a great teacher.</p>
+
+    </footer>
+
+</body>
+</html>
